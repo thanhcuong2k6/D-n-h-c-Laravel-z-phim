@@ -14,9 +14,7 @@
         <div class="flex flex-col md:flex-row gap-12">
             <div class="w-full md:w-1/3">
                 <div class="glass-card rounded-[2.5rem] overflow-hidden">
-                    <img src="{{ $movie->poster_url ?? 'https://via.placeholder.com/600x900?text=Kh%C3%B4ng+c%C3%B3+poster' }}" alt="{{ $movie->title }}" class="w-full h-auto">
-                </div>
-            </div>
+                        <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="w-full h-auto">
             
             <div class="flex-1">
                 <h1 class="text-5xl font-black text-white mb-6 uppercase tracking-tighter">{{ $movie->title }}</h1>

@@ -49,12 +49,10 @@
                         <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
                     @enderror
 
-                    @if($movie->poster_url)
-                        <div class="mt-4">
-                            <p class="text-sm text-gray-500 mb-2">Poster hiện tại:</p>
-                            <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="h-40 rounded-xl object-cover border border-gray-200">
-                        </div>
-                    @endif
+                    <div class="mt-4">
+                        <p class="text-sm text-gray-500 mb-2">Poster hiện tại:</p>
+                        <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="h-40 rounded-xl object-cover border border-gray-200">
+                    </div>
                 </div>
 
                 <div class="md:col-span-2">

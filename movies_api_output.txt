@@ -1,0 +1,10 @@
+﻿1 | Dune: Part Two | posters/4KfDpwjrrzkuNjgZf4lrW92ReY4tAXFrReylVIX3.jpg | http://127.0.0.1:8000/storage/posters/4KfDpwjrrzkuNjgZf4lrW92ReY4tAXFrReylVIX3.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+2 | Oppenheimer | posters/q1iT0tiyPf6a373KbcXzAfw4eVr6fpJkV8Wq1zFu.jpg | http://127.0.0.1:8000/storage/posters/q1iT0tiyPf6a373KbcXzAfw4eVr6fpJkV8Wq1zFu.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+3 | Interstellar | posters/7ACJ6M3N1sBqF3QsCnElCuJRDyyaG6PJ0HCPTm0x.jpg | http://127.0.0.1:8000/storage/posters/7ACJ6M3N1sBqF3QsCnElCuJRDyyaG6PJ0HCPTm0x.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+4 | The Dark Knight | posters/Hq2ybNdLnIi3UOeeoFZIOctRJTmvcg69MrbpAQJD.jpg | http://127.0.0.1:8000/storage/posters/Hq2ybNdLnIi3UOeeoFZIOctRJTmvcg69MrbpAQJD.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+5 | Spider-Man: Across the Spider-Verse | posters/12CMPjnSZFb1UiW3UQdEeo0OlqENjHv1DuhVTijd.png | http://127.0.0.1:8000/storage/posters/12CMPjnSZFb1UiW3UQdEeo0OlqENjHv1DuhVTijd.png?t=cc7bdaba6f82246e1e35c970ed26cb90
+6 | Avatar: The Way of Water | posters/eFNmZD5qplXaOYWOvinxMsqSZGYvA2aZsiJwx9Lx.png | http://127.0.0.1:8000/storage/posters/placeholder.svg
+7 | Inception | posters/itngFfbW2BpSoOkdd7o0RuHaYaU8bk4JKoC0HeqQ.jpg | http://127.0.0.1:8000/storage/posters/itngFfbW2BpSoOkdd7o0RuHaYaU8bk4JKoC0HeqQ.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+8 | The Shawshank Redemption | posters/sv0Vk47tnNsqfOe4grnDwPxNHbB2GdbUqVDZ5Mpy.png | http://127.0.0.1:8000/storage/posters/sv0Vk47tnNsqfOe4grnDwPxNHbB2GdbUqVDZ5Mpy.png?t=cc7bdaba6f82246e1e35c970ed26cb90
+9 | Ready Player One | posters/8UfS6kD3mP1AWfupuOLCYnfruX1I72Prh6k8vWsh.jpg | http://127.0.0.1:8000/storage/posters/8UfS6kD3mP1AWfupuOLCYnfruX1I72Prh6k8vWsh.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90
+10 | Dune: Part Two | posters/4KfDpwjrrzkuNjgZf4lrW92ReY4tAXFrReylVIX3.jpg | http://127.0.0.1:8000/storage/posters/4KfDpwjrrzkuNjgZf4lrW92ReY4tAXFrReylVIX3.jpg?t=cc7bdaba6f82246e1e35c970ed26cb90

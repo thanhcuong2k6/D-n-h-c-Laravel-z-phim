@@ -50,12 +50,12 @@ class DatabaseSeeder extends Seeder
             PaymentSeeder::class,
         ]);
 
-        // Ensure movies have a poster (use placeholder if missing)
+        // Ensure movies have a poster (use local placeholder if missing)
         Movie::whereNull('poster')
             ->orWhere('poster', '')
             ->get()
             ->each(function (Movie $movie) {
-                $movie->poster = 'https://via.placeholder.com/600x900?text=' . urlencode($movie->title ?? 'Poster');
+                $movie->poster = 'posters/placeholder.svg';
                 $movie->save();
             });
     }

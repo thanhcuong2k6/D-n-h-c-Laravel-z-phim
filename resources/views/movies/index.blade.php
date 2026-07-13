@@ -222,19 +222,12 @@
             }
 
             movies.forEach((movie, index) => {
-                const genres = movie.genres?.map(g => g.name).join(', ') || 'Chưa có thể loại';
+                const genres = movie.genres?.map(g => typeof g === 'string' ? g : g.name).join(', ') || 'Chưa có thể loại';
                 const movieCard = document.createElement('div');
                 movieCard.className = 'movie-card-3d';
                 movieCard.innerHTML = `
                     <div class="movie-poster relative overflow-hidden h-64">
-                        ${movie.poster_url
-                            ? `<img src="${movie.poster_url}" alt="${movie.title}" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/250x350?text=${encodeURIComponent(movie.title)}'">`
-                            : `<div class="w-full h-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
-                                <svg class="w-12 h-12 text-white/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 4v16m10-16v16M4 4h16m0 16H4"></path>
-                                </svg>
-                            </div>`
-                        }
+                        <img src="${movie.poster_url}" alt="${movie.title}" class="w-full h-full object-cover" onerror="this.src='{{ asset('storage/posters/placeholder.svg') }}'">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
                             <div class="w-full">
                                 <p class="text-white font-bold text-sm mb-2">${movie.duration} phút</p>
@@ -243,10 +236,10 @@
                         </div>
                     </div>
 
-                    <div class="movie-info">
+                    <div class="movie-info mt-5 space-y-3">
                         <div>
-                            <h3 class="movie-title">${movie.title}</h3>
-                            <p class="movie-desc">${movie.description}</p>
+                            <h3 class="movie-title text-2xl font-bold text-white">${movie.title}</h3>
+                            <p class="movie-desc text-slate-300 mt-2">${movie.description}</p>
                         </div>
                         <a href="/movies/${movie.id}" class="btn-3d w-full justify-center">
                             <span>Mua vé</span>
@@ -277,7 +270,12 @@
                 displayMovies(allMovies);
             } else {
                 const filtered = allMovies.filter(movie => {
-                    return movie.genres?.some(g => g.name === genre);
+                    return movie.genres?.some(g => {
+                        if (typeof g === 'string') {
+                            return g === genre;
+                        }
+                        return g.name === genre;
+                    });
                 });
                 displayMovies(filtered);
             }

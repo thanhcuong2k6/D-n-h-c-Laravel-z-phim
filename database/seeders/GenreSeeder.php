@@ -13,13 +13,13 @@ class GenreSeeder extends Seeder
      */
     public function run(): void
     {
-        DB::table('genres')->insert([
+        DB::table('genres')->upsert([
             ['name' => 'Action'],
             ['name' => 'Comedy'],
             ['name' => 'Drama'],
             ['name' => 'Horror'],
             ['name' => 'Romance'],
             ['name' => 'Sci-Fi'],
-        ]);
+        ], ['name']);
     }
 }

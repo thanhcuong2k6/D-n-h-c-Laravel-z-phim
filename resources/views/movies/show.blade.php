@@ -4,11 +4,7 @@
 <div class="relative min-h-[50vh] -mt-24 mb-12 flex items-end">
     <!-- Backdrop Background -->
     <div class="absolute inset-0 overflow-hidden">
-        @if($movie->poster_url)
-            <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="w-full h-full object-cover opacity-30 blur-2xl scale-110">
-        @else
-            <div class="w-full h-full bg-slate-900"></div>
-        @endif
+        <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="w-full h-full object-cover opacity-30 blur-2xl scale-110">
         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
     </div>
 
@@ -17,11 +13,7 @@
             <!-- Poster -->
             <div class="flex-shrink-0 relative group">
                 <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-[2rem] blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-                @if($movie->poster_url)
-                    <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="relative w-64 md:w-80 h-auto rounded-3xl shadow-2xl border border-white/10">
-                @else
-                    <div class="relative w-64 md:w-80 h-96 bg-slate-800 rounded-3xl flex items-center justify-center text-slate-500 italic border border-white/5">Không có poster</div>
-                @endif
+                <img src="{{ $movie->poster_url }}" alt="{{ $movie->title }}" class="relative w-64 md:w-80 h-auto rounded-3xl shadow-2xl border border-white/10">
             </div>
 
             <!-- Basic Info -->

@@ -20,7 +20,7 @@ class MovieResource extends JsonResource
             'poster_url' => $this->poster_url,
             'trailer' => $this->trailer,
             'genres' => $this->whenLoaded('genres', function () {
-                return $this->genres->pluck('name');
+                return $this->genres->pluck('name')->unique()->values();
             }),
             'showtimes' => ShowtimeResource::collection($this->whenLoaded('showtimes')),
             'created_at' => $this->created_at,

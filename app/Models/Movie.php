@@ -28,16 +28,24 @@ class Movie extends Model
 
     public function getPosterUrlAttribute()
     {
+        $placeholder = asset('storage/posters/placeholder.svg');
+
         if (! $this->poster) {
-            return null;
+            return $placeholder;
         }
 
         if (str_starts_with($this->poster, 'http')) {
             return $this->poster;
         }
 
-        // Use asset helper to properly link to public/storage via symlink
-        return asset('storage/' . $this->poster) . '?t=' . md5($this->updated_at);
+        $posterPath = ltrim($this->poster, '/');
+        $localPath = storage_path('app/public/' . $posterPath);
+
+        if (! file_exists($localPath)) {
+            return $placeholder;
+        }
+
+        return asset('storage/' . $posterPath) . '?t=' . md5($this->updated_at);
     }
 
     public function getTrailerUrlAttribute()

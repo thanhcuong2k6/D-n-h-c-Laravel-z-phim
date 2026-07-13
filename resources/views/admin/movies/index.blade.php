@@ -49,11 +49,7 @@
                         <td class="px-6 py-4 whitespace-nowrap">
                             <div class="flex items-center">
                                 <div class="flex-shrink-0 h-12 w-8">
-                                    @if($movie->poster_url)
-                                        <img class="h-12 w-8 object-cover rounded" src="{{ $movie->poster_url }}" alt="{{ $movie->title }}">
-                                    @else
-                                        <div class="h-12 w-8 bg-gray-300 rounded flex items-center justify-center text-xs text-gray-600">Không có</div>
-                                    @endif
+                                    <img class="h-12 w-8 object-cover rounded" src="{{ $movie->poster_url }}" alt="{{ $movie->title }}">
                                 </div>
                                 <div class="ml-4">
                                     <div class="text-sm font-medium text-gray-900">{{ $movie->title }}</div>
